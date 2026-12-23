@@ -1,6 +1,6 @@
 # Stock Health Monitor
 
-A FastAPI service that tracks stock prices in real time, detects upward and downward trends, scores each stock's health (0-100), and turns that into a strong buy / buy / hold / sell / strong sell call.
+tracks stock prices in real time, detects upward and downward trends, scores each stock's health (0-100), and turns that into a strong buy / buy / hold / sell / strong sell call.
 
 > Educational project. Signals come from simple heuristics and are **not financial advice**.
 
